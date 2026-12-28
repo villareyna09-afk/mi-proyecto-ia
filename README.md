@@ -1,5 +1,5 @@
 # DespejeTutor IA
-Proyecto del curso de IA en desarrollo
+Proyecto del curso de IA en desarrollo de despeje
 
 ## Resumen
 Asistente educativo que identifica en qué paso de un despeje algebraico falla un estudiante y sugiere ejercicios focalizados para reforzar conceptos básicos sin depender de conexión constante.
