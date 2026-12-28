@@ -4,6 +4,9 @@ Proyecto del curso de IA en desarrollo
 ## Resumen
 Asistente educativo que identifica en qué paso de un despeje algebraico falla un estudiante y sugiere ejercicios focalizados para reforzar conceptos básicos sin depender de conexión constante.
 
+## Resumen
+Asistente educativo que identifica en qué paso de un despeje algebraico falla un estudiante y sugiere ejercicios focalizados para reforzar conceptos básicos sin depender de conexión constante.
+
 ## Antecedentes
 En cursos introductorios y de nivelación, muchos estudiantes entienden la teoría pero se atascan en pasos mecánicos (signos, fracciones o inversos multiplicativos).
 - Dificultad para detectar si el error es conceptual o de cálculo.
