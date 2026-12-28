@@ -1,5 +1,3 @@
-# mi-proyecto-ia
-Proyecto del curso de IA en desarrollo
 # DespejeTutor IA
 Proyecto del curso de IA en desarrollo
 
